@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shin’nen Corp – Studio UI/UX dan Website</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;700;800&family=Plus+Jakarta+Sans:wght@400;500;700&family=Noto+Serif+JP:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- HERO SECTION -->
+<section class="intro" id="intro">
+  <div class="kanji" aria-hidden="true">信念</div>
+  <div class="intro-in">
+    <div class="sel"><i></i><i></i><i></i><i></i><span class="tag">UI/UX Corporation</span><h1>Shin’nen Corp</h1></div>
+    <p class="slogan">Kami merancang antarmuka yang membuat orang percaya pada bisnismu.</p>
+    <p class="sub">Studio UI/UX dan pembuatan website. Shin’nen (信念) berarti keyakinan, dan itu yang kami bangun di setiap layar.</p>
+    <button class="btn" id="more" type="button">View More</button>
+  </div>
+</section>
+
+<!-- WEBSITE UTAMA -->
+<div id="site" hidden>
+<header><div class="wrap nav">
+  <a class="logo" href="#home"><img src="img/logo.png" alt="Shin’nen Corp" class="logo-img">Shin’nen Corp</a>
+  <ul class="links">
+    <li><a href="#home">Home</a></li><li><a href="#about">About Us</a></li><li><a href="#portfolio">Portfolio</a></li>
+    <li><a href="#services">Our Services</a></li><li><a href="#why">Why Choose Us</a></li><li><a href="#contact">Contact Us</a></li>
+  </ul>
+  <a class="btn" href="#contact">Free Consultation</a>
+  <button class="burger" type="button" aria-label="Buka menu">☰</button>
+</div></header>
+
+<main>
+<section class="home" id="home"><div class="wrap two">
+  <div>
+    <h2>Tampilan yang jelas membuat pelanggan lebih cepat memutuskan.</h2>
+    <p class="lead">Dari riset pengguna sampai website siap tayang, tim kami merancang pengalaman yang enak dipakai dan terlihat meyakinkan.</p>
+    <div class="row"><a class="btn" href="#contact">Mulai proyek</a><a class="btn ghost" href="#portfolio">Lihat portfolio</a></div>
+  </div>
+  <div class="board" aria-hidden="true">
+    <div class="b1"><b>Aa</b><small>Sora Bold</small></div>
+    <div class="b2"><i></i><i></i><i></i><i></i></div>
+    <div class="b3"><span class="pill">Beli sekarang</span><span class="pill o">Pelajari</span></div>
+    <div class="b4"><p>Pendaftaran</p><span></span><span></span><em>Lanjutkan</em></div>
+  </div>
+</div></section>
+
+<section class="s alt" id="about"><div class="wrap two">
+  <div>
+    <h2>About Us</h2>
+    <p class="lead">Shin’nen Corp adalah studio desain UI/UX yang membantu bisnis tampil profesional di layar. Kami percaya desain yang baik bukan sekadar cantik, tetapi membuat orang paham dan berani bertindak.</p>
+  </div>
+  <ul class="facts">
+    <li><b>Berawal dari keyakinan</b>Nama kami berarti keyakinan: setiap keputusan desain harus punya alasan yang bisa dijelaskan.</li>
+    <li><b>Tim lintas keahlian</b>Peneliti, desainer UI, dan developer bekerja bersama sejak hari pertama.</li>
+    <li><b>Fokus pada hasil</b>Kami mengukur keberhasilan dari pendaftaran, pembelian, dan pertanyaan yang masuk.</li>
+  </ul>
+</div></section>
+
+<section class="s" id="portfolio"><div class="wrap">
+  <div class="head"><h2>Portfolio</h2><p class="lead">Contoh proyek ilustratif dari berbagai bidang usaha.</p></div>
+  <div class="tabs" role="group" aria-label="Filter portfolio">
+    <button class="on" data-f="all" type="button">Semua</button><button data-f="web" type="button">Web</button><button data-f="mobile" type="button">Mobile</button><button data-f="dash" type="button">Dashboard</button>
+  </div>
+  <div class="grid">
+    <article class="card" data-cat="web"><img class="shot" src="img/sakura-ryokan.png" alt="Mockup website Sakura Ryokan dengan Gunung Fuji, matahari, dan bunga sakura" loading="lazy"><div class="info"><small>Web</small><h3>Sakura Ryokan</h3><p>Website pemesanan penginapan tradisional dengan galeri kamar yang lega dan booking 3 langkah.</p></div></article>
+    <article class="card" data-cat="web"><img class="shot" src="img/matcha-hoshi.png" alt="Mockup toko online Matcha Hoshi dengan kaleng teh dan gerbang torii" loading="lazy"><div class="info"><small>Web</small><h3>Matcha Hoshi</h3><p>Toko online teh matcha dengan katalog bersih dan checkout yang singkat.</p></div></article>
+    <article class="card" data-cat="mobile"><img class="shot" src="img/kaze-transit.png" alt="Mockup aplikasi Kaze Transit di depan matahari merah" loading="lazy"><div class="info"><small>Mobile</small><h3>Kaze Transit</h3><p>Aplikasi jadwal kereta dan rute perjalanan yang bisa dibaca sekilas.</p></div></article>
+    <article class="card" data-cat="mobile"><img class="shot" src="img/kenko-care.png" alt="Mockup aplikasi Kenko Care dengan kalender janji temu dan bunga sakura" loading="lazy"><div class="info"><small>Mobile</small><h3>Kenko Care</h3><p>Aplikasi janji temu dokter dengan kalender yang mudah dipahami.</p></div></article>
+    <article class="card" data-cat="dash"><img class="shot" src="img/hikari-logistics.png" alt="Mockup dashboard Hikari Logistics dengan grafik batang dan donat" loading="lazy"><div class="info"><small>Dashboard</small><h3>Hikari Logistics</h3><p>Dashboard pelacakan kiriman dan performa armada untuk tim operasional.</p></div></article>
+    <article class="card" data-cat="web"><img class="shot" src="img/torii-estate.png" alt="Mockup website Torii Estate dengan rumah, gunung, dan gerbang torii" loading="lazy"><div class="info"><small>Web</small><h3>Torii Estate</h3><p>Website katalog properti dengan pencarian rumah yang cepat.</p></div></article>
+  </div>
+</div></section>
+
+<section class="s alt" id="services"><div class="wrap">
+  <div class="head"><h2>Our Services</h2><p class="lead">Pilih layanan untuk melihat apa saja yang kamu dapatkan.</p></div>
+  <div class="svc">
+    <div class="svc-list">
+      <button class="on" data-p="ui" type="button">Desain UI</button><button data-p="ux" type="button">Riset dan UX</button>
+      <button data-p="web" type="button">Pembuatan Website</button><button data-p="re" type="button">Redesain Website</button>
+    </div>
+    <div>
+      <div class="svc-panel on" data-p="ui"><h3>Desain UI</h3><p>Tampilan yang konsisten dengan identitas bisnismu dan mudah dikembangkan.</p><ul><li>Desain semua halaman penting</li><li>Design system: warna, huruf, komponen</li><li>File Figma siap diserahkan</li></ul></div>
+      <div class="svc-panel" data-p="ux"><h3>Riset dan UX</h3><p>Kami memahami pelangganmu dulu, baru merancang alurnya.</p><ul><li>Wawancara dan survei pengguna</li><li>Pemetaan alur dan wireframe</li><li>Uji prototype dengan pengguna asli</li></ul></div>
+      <div class="svc-panel" data-p="web"><h3>Pembuatan Website</h3><p>Dari company profile sampai toko online yang cepat dan nyaman di ponsel.</p><ul><li>Responsif di semua layar</li><li>Optimasi kecepatan dan SEO dasar</li><li>Bantuan peluncuran dan domain</li></ul></div>
+      <div class="svc-panel" data-p="re"><h3>Redesain Website</h3><p>Kami rapikan website lama tanpa membuat pelanggan lama bingung.</p><ul><li>Audit tampilan dan alur</li><li>Struktur halaman yang lebih jelas</li><li>Migrasi konten yang aman</li></ul></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="s" id="why"><div class="wrap">
+  <div class="head"><h2>Why Choose Us</h2><p class="lead">Alasan bisnis memilih Shin’nen Corp sebagai mitra desain.</p></div>
+  <div class="why">
+    <div><h3>Desain berbasis riset</h3><p>Setiap layar punya alasan dan data pengguna di baliknya, bukan tebakan.</p></div>
+    <div><h3>Revisi yang jelas</h3><p>Jumlah revisi dan tahap persetujuan disepakati di awal, jadi tidak ada kejutan.</p></div>
+    <div><h3>Tepat waktu</h3><p>Jadwal kerja dibagikan sejak awal dan kamu mendapat laporan di setiap tahap.</p></div>
+    <div><h3>Dukungan setelah tayang</h3><p>Kami pantau website selama 30 hari pertama dan siap memperbaiki jika ada kendala.</p></div>
+  </div>
+</div></section>
+
+<section class="s contact" id="contact"><div class="wrap two">
+  <div>
+    <h2>Contact Us</h2>
+    <p class="lead">Ceritakan proyekmu. Kami balas dalam 1 hari kerja dan siapkan sesi konsultasi gratis 30 menit.</p>
+    <ul class="info-list"><li>ryujp79@gmail.com</li><li>Cirebon, Indonesia</li><li>Senin sampai Jumat, 09.00 sampai 17.00</li></ul>
+  </div>
+  <div class="form">
+    <label>Nama<input id="f-nama" autocomplete="name"></label>
+    <label>Email<input id="f-email" type="email" autocomplete="email"></label>
+    <label>Topik<select id="f-topik"><option>Desain UI</option><option>Riset dan UX</option><option>Pembuatan Website</option><option>Redesain Website</option><option>Lainnya</option></select></label>
+    <label>Pesan<textarea id="f-pesan"></textarea></label>
+    <button class="btn" id="send" type="button">Kirim pesan</button>
+    <div class="msg" id="ok" role="status"></div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div class="fgrid">
+    <div><a class="logo" href="#home"><i></i>Shin’nen Corp</a><p>Studio UI/UX dan website yang dibangun di atas keyakinan.</p></div>
+    <ul><li><a href="#about">About Us</a></li><li><a href="#portfolio">Portfolio</a></li><li><a href="#services">Our Services</a></li></ul>
+    <ul><li><a href="#why">Why Choose Us</a></li><li><a href="#contact">Contact Us</a></li></ul>
+  </div>
+  <div class="copy">© 2026 Shin’nen Corp. Semua hak dilindungi.</div>
+</div></footer>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
